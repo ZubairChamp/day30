@@ -26,6 +26,48 @@
                 background-color: #ffe066;
                 color: black;
             }
+            .section{
+                text-align: center;
+                padding: 50px 80px;
+
+            }
+            .section-dark{
+                background-color: #282e34;
+                color:#ddd;
+            }
+            .img1{
+                background-image: url("img1.png");
+                min-height: 400px;
+            }
+            .img2{
+                background-image: url("img2.jpg");
+                min-height: 400px;
+            }
+            .img1,.img2{
+                position: relative;
+                opacity: 0.70;
+                background-position: center;
+                background-size: cover;
+                background-repeat: no-repeat;
+                background-attachment: fixed;
+
+            }
+            .pText{
+                position: absolute;
+                top: 50%;
+                width: 100%;
+                text-align: center;
+                color: #000;
+                font-size: 27px;
+                letter-spacing: 8px;
+                text-transform: uppercase;
+            }
+            .pText .border-trans{
+                background-color: transparent;
+
+            }
+                
+            
         </style>
     </head>
     <body>
@@ -37,10 +79,31 @@
         </div>
 
 <section>
-    <img src="img1.png" alt="img1" class="mySlides" style="height: 500px;">
-    <img src="img2.jpg" alt="img2" class="mySlides" style="height: 500px;">
-    <img src="img3.jpg" alt="img3" class="mySlides" style="height: 500px;">
+    <img src="img1.png" alt="img1" class="mySlides" style="height: 500px;width: 1500px;">
+    <img src="img2.jpg" alt="img2" class="mySlides" style="height: 500px;width: 1500px;">
+    <img src="img3.jpg" alt="img3" class="mySlides" style="height: 500px;width: 1500px;">
 </section>
+
+
+<section class="section section-dark">
+    <h2>topic1</h2>
+    <p>in this paragraph we will be adding content related to topic1</p>
+</section>
+<div class="img1">
+<div class="pText">
+<span class="border-trans">img1 text</span>
+</div>
+</div>
+
+<section class="section section-dark">
+    <h2>topic2</h2>
+    <p>in this paragraph we will be adding content related to topic2</p>
+</section>
+<div class="img2">
+<div class="pText">
+<span class="border-trans">img2 text</span>
+</div>
+</div>
        <script>
             var myindex = 0
             carousel()
